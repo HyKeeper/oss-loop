@@ -22,3 +22,9 @@ oss-loop separates issue discovery, repository contribution policy, preflight va
 - merge-oriented metrics and lifecycle monitoring
 
 See [docs/design.md](docs/design.md) for the lifecycle overview.
+
+## Quick start
+
+1. Read [docs/design.md](docs/design.md) for the lifecycle model.
+2. Review the pull-request states and confirmation workflow.
+3. Use the modules as a checklist for a small, verifiable contribution.
